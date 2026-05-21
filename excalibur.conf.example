@@ -1,0 +1,23 @@
+; Excalibur Configuration Example
+; Copy to excalibur.conf and fill in your keys
+
+[gateway]
+port = 8080
+log_level = info
+
+[openai]
+; api_key = sk-your-key
+model = gpt-4o
+
+[nvidia]
+; api_key = nvapi-your-key
+; Also reads from NVIDIA_API_KEY environment variable
+model = meta/llama-3.1-8b-instruct
+
+[anthropic]
+; api_key = sk-ant-your-key
+model = claude-3-5-sonnet-20241022
+
+[ollama]
+base_url = http://localhost:11434
+model = llama3.2

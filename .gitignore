@@ -1,0 +1,14 @@
+build/
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.swp
+*.swo
+*~
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
